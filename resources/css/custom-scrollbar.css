@@ -1,0 +1,20 @@
+/* Menghilangkan scrollbar bawaan untuk Firefox */
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #fb923c #f3f4f6; /* thumb and track color */
+}
+
+/* Kustomisasi scrollbar untuk browser Webkit (Chrome, Safari, Edge) */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {    background-color: #f3f4f6; /* Warna track/latar belakang scrollbar */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #fb923c; /* Warna oranye dari tema Anda */
+    border-radius: 10px;
+    border: 2px solid #f3f4f6; /* Memberi sedikit padding di sekitar thumb */
+}
