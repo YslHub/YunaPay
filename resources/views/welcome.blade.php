@@ -27,7 +27,7 @@
 
         /* --- 2. FITUR LAMA: BORDER BERGERAK (POPULAR GAMES) --- */
         @keyframes spin-glow { 0% { --gradient-angle: 0deg; } 100% { --gradient-angle: 360deg; } }
-        @property --gradient-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+        {{ '@' }}property --gradient-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
 
         .card-glow { position: relative; z-index: 10; border-radius: 1rem; background: white; }
         .card-glow::before {
@@ -85,6 +85,7 @@
     {{-- 1. HERO SECTION (UPDATED: STICKY SEARCH) --}}
     {{-- ================================================== --}}
     {{-- Perbaikan: Memisahkan BG dan Konten agar Sticky berfungsi dengan baik --}}
+
     <div class="relative mb-6 h-[350px] mx-4 sm:mx-6 lg:mx-8 mt-6">
 
         <div class="absolute inset-0 rounded-[2rem] overflow-hidden shadow-2xl z-0">
